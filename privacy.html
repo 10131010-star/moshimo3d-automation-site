@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy / プライバシーポリシー - Moshimo3D Automation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></nav>
+<h1>プライバシーポリシー / Privacy Policy</h1>
+<p>最終更新: 2026-12-01 / Last updated: 2026-12-01</p>
+<p class="note"><strong>Summary (English).</strong> Moshimo3D Automation is a single-user tool run locally on the channel owner's PC. It accesses only the owner's own YouTube channel data through OAuth, stores it only on that PC, and never sells, shares, or transfers it to third parties. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>. The use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>1. 事業者・対象</h2>
+<p>このポリシーは、YouTube チャンネル「もしも3D研究所」（<a href="https://www.youtube.com/channel/UC8Q5vcMHQVwBflRE-hQnoTw">チャンネル</a>）の運営者（個人）が自分用に使う「Moshimo3D Automation」に適用されます。ツールを使って認証するのは運営者本人だけで、他の利用者はいません。</p>
+
+<h2>2. 利用する Google / YouTube の権限（スコープ）と目的</h2>
+<table>
+<tr><th>権限</th><th>目的</th></tr>
+<tr><td><code>https://www.googleapis.com/auth/youtube.upload</code></td><td>運営者の動画を、運営者のチャンネルにアップロードする</td></tr>
+<tr><td><code>https://www.googleapis.com/auth/youtube</code></td><td>運営者のチャンネルの動画の題名・説明・サムネイル・公開設定（非公開／公開）を変更し、チャンネルと動画の情報を取得する</td></tr>
+<tr><td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td><td>運営者のチャンネルの分析データ（視聴維持率・平均視聴時間など）を読み取る（読み取り専用）</td></tr>
+</table>
+<p>これらの権限は、上記の目的以外には使いません。広告表示、ユーザープロファイリング、第三者への販売には使いません。</p>
+
+<h2>3. 取得するデータ</h2>
+<ul>
+<li>運営者のチャンネルの情報（チャンネルID・名称・登録者数・動画数・総再生数）</li>
+<li>運営者の動画の情報（動画ID・題名・説明・公開設定・公開日時・長さ・再生数・高評価数・コメント数）</li>
+<li>運営者の動画の公開コメント（本文・投稿日時・高評価数）。コメントの取得は読み取り専用で、返信・投稿・削除は行いません。</li>
+<li>分析データ（取得できる範囲の視聴維持率・平均視聴時間・流入元の集計値。個人を特定しない集計値のみ）</li>
+<li>OAuth の認証トークン（アクセストークン・更新トークン）</li>
+</ul>
+<p>運営者以外の YouTube ユーザーの非公開情報は取得しません。</p>
+
+<h2>4. 保存方法と保存期間</h2>
+<ul>
+<li>すべて運営者のパソコン内にのみ保存します。クラウドのサーバー、データベース、外部サービスへは保存・送信しません。</li>
+<li>認証トークンは、運営者のパソコンのユーザー領域（プロジェクトフォルダの外）に保存し、ソースコード管理・公開リポジトリには含めません。</li>
+<li>統計・コメントは、ローカルの記録ファイルに保存し、動画制作の改善（企画の選定・台本の見直し）のために使います。不要になった記録は運営者が削除します。トークンは、認証を取り消すか、運営者が削除するまで保持します。</li>
+</ul>
+
+<h2>5. 第三者提供・共有・販売</h2>
+<p>取得したデータを、第三者に<strong>提供・共有・販売・移転しません</strong>。広告にも使いません。法令に基づく開示要請があった場合を除きます。</p>
+
+<h2>6. AI の利用について</h2>
+<p>運営者は、制作の補助として AI コーディングアシスタント（Anthropic 社の Claude）を使います。OAuth の認証トークンや認証情報は、AI には渡しません。運営者のチャンネルの統計の概要（再生数など）や、運営者の動画に付いた公開コメントの本文は、運営者がパソコン上でアシスタントを使って改善案を考える際に、アシスタントのセッション内に表示されることがあります。これは運営者自身のチャンネルの改善という、運営者向けの機能の提供のためだけに行い、汎用の AI・機械学習モデルの開発・改善・学習のために YouTube API から取得したデータを使うことはありません。</p>
+
+<h2>7. Google API サービス ユーザーデータポリシー（Limited Use）への準拠</h2>
+<p>Moshimo3D Automation による、Google API から受け取った情報の利用と、他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Google API サービスのユーザーデータに関するポリシー</a>（Limited Use の要件を含む）に準拠します。具体的には、(1) データは運営者に見える機能（動画の管理・改善）の提供・改善のためだけに使い、(2) 他者に転送せず、(3) 広告に使わず、(4) 人が読むのは運営者本人のみです。</p>
+
+<h2>8. YouTube API サービスについて</h2>
+<p>このツールは YouTube API サービスを利用します。運営者は <a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>に拘束されます。Google のプライバシーポリシー: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>。</p>
+
+<h2>9. アクセス権限の取り消しとデータの削除</h2>
+<ul>
+<li>アクセス権限の取り消し: Google アカウントの「<a href="https://myaccount.google.com/permissions">サードパーティのアクセス</a>」で「Moshimo3D Automation」を選び、アクセス権を削除します。取り消すと、ツールは YouTube にアクセスできなくなります。</li>
+<li>データの削除: 運営者のパソコン内の認証トークンと記録ファイルを削除します。</li>
+<li>ユーザーデータの削除要請などは、下記の連絡先にお送りください。</li>
+</ul>
+
+<h2>10. セキュリティ</h2>
+<p>認証トークンはプロジェクトの外の運営者専用の領域に保存し、公開しません。ツールは外部からの接続を受け付けません（サーバーなし）。</p>
+
+<h2>11. 改定</h2>
+<p>内容を変更した場合は、このページに掲載し、最終更新日を更新します。</p>
+
+<h2>12. 連絡先</h2>
+<p>運営者の YouTube チャンネル（<a href="https://www.youtube.com/channel/UC8Q5vcMHQVwBflRE-hQnoTw">もしも3D研究所</a>）のコメント、またはこのサイトの GitHub リポジトリの Issues からご連絡ください。</p>
+</body>
+</html>
